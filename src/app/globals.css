@@ -24,3 +24,23 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.react-flow__pane {
+  cursor: default !important;
+}
+
+/* TAMBAHKAN INI: 
+  Menargetkan semua node di dalam kanvas 
+  dan memaksa kursornya menjadi normal.
+*/
+.react-flow__node {
+  cursor: default !important;
+
+  /* TAMBAHKAN BARIS INI:
+     Mengizinkan teks di dalam node untuk bisa
+     disorot dan disalin seperti teks biasa.
+  */
+  user-select: text !important;
+}
+
+
